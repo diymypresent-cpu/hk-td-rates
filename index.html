@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>香港銀行定期存款利率比較 | HKD · USD · 新舊資金 · 每日10點自動更新</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+HK:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-badge">HK</div>
+        <div>
+          <h1>香港銀行定期存款利率總覽</h1>
+          <p class="subtitle">港元 (HKD) &amp; 美元 (USD) · 按銀行及理財級別分類 · 新資金 / 現有資金對比</p>
+        </div>
+      </div>
+
+      <div class="update-panel">
+        <div class="update-status-row">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span class="schedule-label">每日 10:00 HKT 自動更新</span>
+          <span class="countdown-pill" id="countdown-pill">倒數 --:--:--</span>
+        </div>
+        <div class="update-meta-row">
+          <span id="last-updated-text">上次更新：載入中…</span>
+          <span class="sep">·</span>
+          <span id="hkt-clock">香港時間：--:--:--</span>
+        </div>
+        <div class="update-actions">
+          <button type="button" class="btn btn-sm btn-light" id="refresh-btn">立即檢查更新</button>
+          <button type="button" class="btn btn-sm btn-ghost" id="history-btn">更新紀錄</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Top KPI Strip -->
+    <section class="kpi-grid" aria-label="全城最高利率摘要">
+      <article class="kpi-card kpi-hkd">
+        <div class="kpi-label">港元 (HKD) 最高年利率</div>
+        <div class="kpi-value" id="kpi-hkd-rate">--%</div>
+        <div class="kpi-detail" id="kpi-hkd-detail">載入中…</div>
+      </article>
+      <article class="kpi-card kpi-usd">
+        <div class="kpi-label">美元 (USD) 最高年利率</div>
+        <div class="kpi-value" id="kpi-usd-rate">--%</div>
+        <div class="kpi-detail" id="kpi-usd-detail">載入中…</div>
+      </article>
+      <article class="kpi-card kpi-existing">
+        <div class="kpi-label">現有資金（不轉行）最高息</div>
+        <div class="kpi-value" id="kpi-existing-rate">--%</div>
+        <div class="kpi-detail" id="kpi-existing-detail">載入中…</div>
+      </article>
+      <article class="kpi-card kpi-coverage">
+        <div class="kpi-label">覆蓋銀行與戶口級別</div>
+        <div class="kpi-value" id="kpi-coverage-count">--</div>
+        <div class="kpi-detail">香港存款保障上限每行 HK$800,000</div>
+      </article>
+    </section>
+
+    <!-- Market Insights: Recent 3-Day Offers & 1-Week HKD Trend -->
+    <section class="insights-grid" aria-label="近期優惠及一週利率分析">
+      <article class="insight-card insight-offers">
+        <div class="insight-header">
+          <div>
+            <span class="insight-kicker">焦點速遞</span>
+            <h2>最近三日定期優惠</h2>
+          </div>
+          <span class="insight-period" id="offers-period">載入中…</span>
+        </div>
+        <ul class="offers-list" id="recent-offers-list">
+          <li class="offer-item">載入中…</li>
+        </ul>
+      </article>
+
+      <article class="insight-card insight-analysis">
+        <div class="insight-header">
+          <div>
+            <span class="insight-kicker">市場趨勢</span>
+            <h2>過去一週港元定期利率整體變化</h2>
+          </div>
+          <span class="trend-badge" id="weekly-trend-badge">--</span>
+        </div>
+        <div class="insight-period-sub" id="weekly-period">載入中…</div>
+        <div class="trend-metrics" id="weekly-metrics"></div>
+        <ul class="analysis-list" id="weekly-analysis-list">
+          <li>載入中…</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Controls & Calculator -->
+    <section class="controls-card" aria-label="篩選及利息計算器">
+      <div class="controls-top">
+        <div class="filter-group">
+          <span class="filter-title">存款貨幣</span>
+          <div class="segmented" id="currency-filter" role="group" aria-label="貨幣篩選">
+            <button type="button" class="seg-btn active" data-value="ALL">全部 (HKD / USD)</button>
+            <button type="button" class="seg-btn" data-value="HKD">港元 HKD</button>
+            <button type="button" class="seg-btn" data-value="USD">美元 USD</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-title">資金類型</span>
+          <div class="segmented" id="fund-filter" role="group" aria-label="資金類型篩選">
+            <button type="button" class="seg-btn active" data-value="ALL">全部資金</button>
+            <button type="button" class="seg-btn" data-value="new">新資金</button>
+            <button type="button" class="seg-btn" data-value="existing">現有 / 舊資金</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-title">戶口級別</span>
+          <div class="segmented" id="tier-filter" role="group" aria-label="戶口級別篩選">
+            <button type="button" class="seg-btn active" data-value="ALL">全部級別</button>
+            <button type="button" class="seg-btn" data-value="wealth">高端理財</button>
+            <button type="button" class="seg-btn" data-value="standard">一般理財</button>
+            <button type="button" class="seg-btn" data-value="digital">數字銀行</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls-bottom">
+        <div class="input-row">
+          <label class="field">
+            <span>銀行篩選</span>
+            <select id="bank-select">
+              <option value="ALL">全部銀行</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>重點存期（排序及計息）</span>
+            <select id="tenor-select">
+              <option value="3M" selected>3 個月 (3M)</option>
+              <option value="6M">6 個月 (6M)</option>
+              <option value="12M">12 個月 (12M)</option>
+              <option value="1M">1 個月 (1M)</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>擬定存金額（計算預計利息）</span>
+            <div class="amount-wrap">
+              <span class="amount-prefix" id="amount-prefix">HK$/US$</span>
+              <input type="number" id="amount-input" value="100000" min="1" step="1000" />
+            </div>
+          </label>
+
+          <label class="field field-search">
+            <span>關鍵字搜尋</span>
+            <input type="search" id="search-input" placeholder="搜尋銀行、卓越理財、App…" />
+          </label>
+        </div>
+
+        <div class="view-bar">
+          <div class="quick-amounts">
+            <span class="quick-label">快速金額：</span>
+            <button type="button" class="chip" data-amount="10000">1萬</button>
+            <button type="button" class="chip active" data-amount="100000">10萬</button>
+            <button type="button" class="chip" data-amount="500000">50萬</button>
+            <button type="button" class="chip" data-amount="800000">80萬 (存保上限)</button>
+            <button type="button" class="chip" data-amount="1000000">100萬</button>
+          </div>
+
+          <div class="view-toggle" role="group" aria-label="顯示模式">
+            <button type="button" class="view-btn active" data-view="grouped">🏦 銀行及級別分組</button>
+            <button type="button" class="view-btn" data-view="ranking">🏆 全城利率排行榜</button>
+          </div>
+        </div>
+
+        <div id="dps-warning" class="dps-warning hidden">
+          ⚠️ 提示：閣下輸入金額超過香港存款保障計劃每間銀行最高 <strong>HK$800,000</strong> 法定保障上限，建議分散存放於不同銀行。
+        </div>
+      </div>
+    </section>
+
+    <!-- Results Header -->
+    <div class="results-bar">
+      <div id="results-summary" class="results-summary">正在整理銀行利率…</div>
+      <div class="legend">
+        <span class="badge badge-new">新資金</span>
+        <span class="badge badge-existing">現有資金</span>
+        <span class="legend-note">單位：年利率 % p.a. · 預計利息按單利計算（365日）</span>
+      </div>
+    </div>
+
+    <!-- Main Render Target -->
+    <section id="rates-container" class="rates-container" aria-live="polite"></section>
+
+    <!-- Disclaimer & Automation Info -->
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <h3>數據說明與免責聲明</h3>
+          <p id="disclaimer-text"></p>
+          <p class="footer-note">「新資金」通常指較上月底總存款結餘淨增加的款項（由其他銀行轉入或新存入資金）；同一銀行內部轉帳或到期續存一般只享「現有資金」利率。</p>
+        </div>
+        <div>
+          <h3>每日 10:00 HKT 自動更新機制</h3>
+          <p class="footer-note">系統內建香港時間每日 10:00 AM 自動更新排程（支援本地伺服器排程、macOS launchd 及 GitHub Actions），網頁亦會於每日 10:00 HKT 自動重新載入最新利率快照。</p>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- History Modal -->
+  <div id="history-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="history-modal-title">
+    <div class="modal-backdrop" id="history-backdrop"></div>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="history-modal-title">每日 10:00 HKT 自動更新紀錄</h2>
+        <button type="button" class="modal-close" id="history-close" aria-label="關閉">✕</button>
+      </div>
+      <div class="modal-body" id="history-list">載入中…</div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

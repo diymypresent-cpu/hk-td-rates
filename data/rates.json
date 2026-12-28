@@ -1,0 +1,1534 @@
+{
+  "metadata": {
+    "title": "香港銀行定期存款利率比較",
+    "timezone": "Asia/Hong_Kong",
+    "schedule": "每日 10:00 HKT 自動更新",
+    "lastUpdated": "2026-12-29T00:50:05+08:00",
+    "nextUpdate": "2026-12-29T10:00:00+08:00",
+    "updateMode": "verified_snapshot",
+    "dpsLimitHkd": 800000,
+    "disclaimer": "利率僅供參考（單位：年利率 % p.a.）。實際息率會因應市場拆息、存款金額、理財級別及開立渠道隨時調整，開立前請以各銀行官方手機 App 或網上理財最終報價為準。",
+    "insights": {
+      "recent3DaysOffers": {
+        "period": "2026年12月26日 – 12月29日",
+        "items": [
+          {
+            "bank": "富邦銀行 Fubon",
+            "currency": "USD / HKD",
+            "highlight": "美元 3/4/6個月上調至 4.70%｜港元 3個月 3.55%",
+            "detail": "Fubon+ App 或分行新資金（HK$100萬 / US$12.8萬起），毋須額外投資任務，12個月港元維持 3.75%"
+          },
+          {
+            "bank": "華僑銀行 OCBC",
+            "currency": "HKD",
+            "highlight": "12個月新資金最高 3.78%",
+            "detail": "宏富理財私人客戶新資金 HK$10萬起經分行辦理（一般宏富理財約 3.55%）"
+          },
+          {
+            "bank": "東亞銀行 BEA",
+            "currency": "HKD / USD",
+            "highlight": "顯卓私人理財 3.35%（配合投資可達 4.00%）",
+            "detail": "網上新資金 3/6/12個月 3.35%，美元 3個月 3.95%；配合指定投資/保險 6個月港元可達 4.00%"
+          },
+          {
+            "bank": "年底快閃（數字銀行迎新）",
+            "currency": "HKD",
+            "highlight": "1個月新客高達 20% – 25%（12月31日截止）",
+            "detail": "平安數字銀行首5萬港元 1個月 20% / 大象銀行首5千港元 1個月 25%，限全新客戶並設金額上限"
+          }
+        ]
+      },
+      "weeklyHkdAnalysis": {
+        "period": "過去一週（2026年12月22日 – 12月29日）",
+        "trendTag": "年結偏緊 · 穩中有升",
+        "trendDirection": "up",
+        "metrics": [
+          { "label": "1個月 HIBOR", "value": "4.01% – 4.15%" },
+          { "label": "大行3個月新資金", "value": "2.40%" },
+          { "label": "中小/數字行中長線", "value": "3.05% – 3.78%" }
+        ],
+        "points": [
+          "拆息年結抽升：12月下旬受跨年結算資金需求帶動，1個月 HIBOR 重上 4厘以上，刺激銀行年底前加碼吸納跨年新資金。",
+          "中小行及數字行上調：本週追蹤數據顯示，富邦（+0.10%）、華僑（+0.10%）、東亞（+0.05%–0.10%）、星展（+0.10%）及 WeLab（+0.05%–0.20%）均有調升；四大行常規港元新資金則維持 2.40%–3.10%。",
+          "市場分化與展望：迎新短存（20%–25%）僅限極小額新客並於 12月31日截止；踏入 2027年1月年結因素消退後，港元定期息率或現新一輪調整。"
+        ]
+      }
+    },
+    "bankSync": {
+      "hsbc": {
+        "status": "snapshot_retained",
+        "checkedAt": "2026-12-29T00:50:05+08:00",
+        "reason": "SocketError: Failed to open TCP connection to www.hsbc.com.hk:443 (getaddrinfo: nodename nor servname provided, or not known)"
+      },
+      "bochk": {
+        "status": "snapshot_retained",
+        "checkedAt": "2026-12-29T00:50:05+08:00",
+        "reason": "SocketError: Failed to open TCP connection to www.bochk.com:443 (getaddrinfo: nodename nor servname provided, or not known)"
+      },
+      "hangseng": {
+        "status": "snapshot_retained",
+        "checkedAt": "2026-12-29T00:50:05+08:00",
+        "reason": "SocketError: Failed to open TCP connection to www.hangseng.com:443 (getaddrinfo: nodename nor servname provided, or not known)"
+      },
+      "sc": {
+        "status": "snapshot_retained",
+        "checkedAt": "2026-12-29T00:50:05+08:00",
+        "reason": "SocketError: Failed to open TCP connection to www.sc.com:443 (getaddrinfo: nodename nor servname provided, or not known)"
+      },
+      "citi": {
+        "status": "snapshot_retained",
+        "checkedAt": "2026-12-29T00:50:05+08:00",
+        "reason": "SocketError: Failed to open TCP connection to www.citibank.com.hk:443 (getaddrinfo: nodename nor servname provided, or not known)"
+      },
+      "dbs": {
+        "status": "snapshot_retained",
+        "checkedAt": "2026-12-29T00:50:05+08:00",
+        "reason": "SocketError: Failed to open TCP connection to www.dbs.com.hk:443 (getaddrinfo: nodename nor servname provided, or not known)"
+      },
+      "bea": {
+        "status": "snapshot_retained",
+        "checkedAt": "2026-12-29T00:50:05+08:00",
+        "reason": "SocketError: Failed to open TCP connection to www.hkbea.com:443 (getaddrinfo: nodename nor servname provided, or not known)"
+      },
+      "fubon": {
+        "status": "snapshot_retained",
+        "checkedAt": "2026-12-29T00:50:05+08:00",
+        "reason": "SocketError: Failed to open TCP connection to www.fubonbank.com.hk:443 (getaddrinfo: nodename nor servname provided, or not known)"
+      },
+      "ocbc": {
+        "status": "snapshot_retained",
+        "checkedAt": "2026-12-29T00:50:05+08:00",
+        "reason": "SocketError: Failed to open TCP connection to www.ocbc.com.hk:443 (getaddrinfo: nodename nor servname provided, or not known)"
+      },
+      "mox": {
+        "status": "snapshot_retained",
+        "checkedAt": "2026-12-29T00:50:05+08:00",
+        "reason": "SocketError: Failed to open TCP connection to mox.com:443 (getaddrinfo: nodename nor servname provided, or not known)"
+      },
+      "welab": {
+        "status": "snapshot_retained",
+        "checkedAt": "2026-12-29T00:50:05+08:00",
+        "reason": "SocketError: Failed to open TCP connection to www.welab.bank:443 (getaddrinfo: nodename nor servname provided, or not known)"
+      },
+      "livi": {
+        "status": "snapshot_retained",
+        "checkedAt": "2026-12-29T00:50:05+08:00",
+        "reason": "SocketError: Failed to open TCP connection to www.livibank.com:443 (getaddrinfo: nodename nor servname provided, or not known)"
+      },
+      "za": {
+        "status": "snapshot_retained",
+        "checkedAt": "2026-12-29T00:50:05+08:00",
+        "reason": "SocketError: Failed to open TCP connection to bank.za.group:443 (getaddrinfo: nodename nor servname provided, or not known)"
+      },
+      "cmbwinglung": {
+        "status": "snapshot_retained",
+        "checkedAt": "2026-12-29T00:50:05+08:00",
+        "reason": "SocketError: Failed to open TCP connection to www.cmbwinglungbank.com:443 (getaddrinfo: nodename nor servname provided, or not known)"
+      }
+    }
+  },
+  "banks": [
+    {
+      "id": "hsbc",
+      "name": "滙豐銀行",
+      "shortName": "滙豐 HSBC",
+      "englishName": "HSBC Hong Kong",
+      "category": "traditional",
+      "color": "#DB0011",
+      "officialUrl": "https://www.hsbc.com.hk/zh-hk/accounts/products/time-deposits/",
+      "tiers": [
+        {
+          "id": "hsbc-premier",
+          "name": "卓越理財尊尚 / 卓越理財",
+          "englishName": "Premier Elite / Premier",
+          "tierLevel": "wealth",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": null,
+                "3M": 2.4,
+                "6M": 2.2,
+                "12M": null,
+                "minDeposit": 10000,
+                "channel": "HSBC HK App / 網上理財",
+                "notes": "合資格新資金優惠；另有交易薈掛鈎1個月高息推廣"
+              },
+              "existing": {
+                "1M": 0.1,
+                "3M": 0.3,
+                "6M": 0.4,
+                "12M": 0.5,
+                "minDeposit": 10000,
+                "channel": "網上理財 / 分行",
+                "notes": "現有資金參考牌價（實際以 App 即時報價為準）"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": null,
+                "3M": 3.2,
+                "6M": 3.3,
+                "12M": 3.2,
+                "minDeposit": 2000,
+                "channel": "HSBC HK App / 網上理財",
+                "notes": "卓越理財客戶合資格新資金優惠（12月下旬3/12個月約3.20%、6個月3.30%）"
+              },
+              "existing": {
+                "1M": 1.2,
+                "3M": 1.8,
+                "6M": 1.9,
+                "12M": 1.9,
+                "minDeposit": 2000,
+                "channel": "網上理財 / 分行",
+                "notes": "現有資金一般牌價參考"
+              }
+            }
+          }
+        },
+        {
+          "id": "hsbc-one",
+          "name": "HSBC One / 個人綜合理財",
+          "englishName": "HSBC One / Personal",
+          "tierLevel": "standard",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": null,
+                "3M": 2.4,
+                "6M": 2.2,
+                "12M": null,
+                "minDeposit": 10000,
+                "channel": "HSBC HK App / 網上理財",
+                "notes": "須為合資格新資金，經手機或網上銀行開立"
+              },
+              "existing": {
+                "1M": 0.1,
+                "3M": 0.25,
+                "6M": 0.35,
+                "12M": 0.45,
+                "minDeposit": 10000,
+                "channel": "網上理財 / 分行",
+                "notes": "現有資金參考牌價"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": null,
+                "3M": 3.0,
+                "6M": 3.1,
+                "12M": 3.0,
+                "minDeposit": 2000,
+                "channel": "HSBC HK App / 網上理財",
+                "notes": "HSBC One 新資金優惠（3/12個月約3.00%、6個月約3.10%）"
+              },
+              "existing": {
+                "1M": 1.0,
+                "3M": 1.6,
+                "6M": 1.7,
+                "12M": 1.7,
+                "minDeposit": 2000,
+                "channel": "網上理財 / 分行",
+                "notes": "現有資金一般牌價參考"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bochk",
+      "name": "中國銀行（香港）",
+      "shortName": "中銀香港 BOCHK",
+      "englishName": "Bank of China (Hong Kong)",
+      "category": "traditional",
+      "color": "#A71930",
+      "officialUrl": "https://www.bochk.com/tc/deposits/time.html",
+      "tiers": [
+        {
+          "id": "bochk-private-wealth",
+          "name": "私人財富 / 中銀理財",
+          "englishName": "Private Wealth / Wealth Management",
+          "tierLevel": "wealth",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": null,
+                "3M": 2.4,
+                "6M": 2.4,
+                "12M": null,
+                "minDeposit": 10000,
+                "channel": "手機銀行 / 網上銀行",
+                "notes": "「新資金特優定期存款」；外幣兌換1個月另設高息推廣"
+              },
+              "existing": {
+                "1M": 0.15,
+                "3M": 0.45,
+                "6M": 0.55,
+                "12M": 0.65,
+                "minDeposit": 10000,
+                "channel": "網上銀行 / 分行",
+                "notes": "現有資金標準牌價參考"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": null,
+                "3M": 3.3,
+                "6M": 3.3,
+                "12M": null,
+                "minDeposit": 1000,
+                "channel": "手機銀行 / 網上銀行",
+                "notes": "私人財富及中銀理財新資金優惠"
+              },
+              "existing": {
+                "1M": 1.3,
+                "3M": 2.0,
+                "6M": 2.1,
+                "12M": 2.1,
+                "minDeposit": 1000,
+                "channel": "網上銀行 / 分行",
+                "notes": "現有資金標準牌價參考"
+              }
+            }
+          }
+        },
+        {
+          "id": "bochk-enrich",
+          "name": "智盈理財 / 自在理財",
+          "englishName": "Enrich Banking / i-Free Banking",
+          "tierLevel": "standard",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": null,
+                "3M": 2.4,
+                "6M": 2.4,
+                "12M": null,
+                "minDeposit": 10000,
+                "channel": "手機銀行 / 網上銀行",
+                "notes": "合資格新資金網上特優利率"
+              },
+              "existing": {
+                "1M": 0.1,
+                "3M": 0.35,
+                "6M": 0.45,
+                "12M": 0.55,
+                "minDeposit": 10000,
+                "channel": "網上銀行 / 分行",
+                "notes": "現有資金標準牌價參考"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": null,
+                "3M": 3.1,
+                "6M": 3.1,
+                "12M": null,
+                "minDeposit": 1000,
+                "channel": "手機銀行 / 網上銀行",
+                "notes": "智盈／自在理財新資金優惠"
+              },
+              "existing": {
+                "1M": 1.1,
+                "3M": 1.8,
+                "6M": 1.9,
+                "12M": 1.9,
+                "minDeposit": 1000,
+                "channel": "網上銀行 / 分行",
+                "notes": "現有資金標準牌價參考"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "hangseng",
+      "name": "恒生銀行",
+      "shortName": "恒生 Hang Seng",
+      "englishName": "Hang Seng Bank",
+      "category": "traditional",
+      "color": "#008566",
+      "officialUrl": "https://www.hangseng.com/zh-hk/personal/banking-services/deposits/time-deposit/",
+      "tiers": [
+        {
+          "id": "hangseng-prestige",
+          "name": "優越私人理財 / 優越理財",
+          "englishName": "Prestige Private / Prestige",
+          "tierLevel": "wealth",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": null,
+                "3M": 2.4,
+                "6M": 2.2,
+                "12M": null,
+                "minDeposit": 10000,
+                "channel": "恒生 Mobile App / 網上理財",
+                "notes": "網上尊享新資金定存優惠"
+              },
+              "existing": {
+                "1M": 0.1,
+                "3M": 0.35,
+                "6M": 0.45,
+                "12M": 0.55,
+                "minDeposit": 10000,
+                "channel": "網上理財 / 分行",
+                "notes": "現有資金牌價參考"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": null,
+                "3M": 3.8,
+                "6M": 4.0,
+                "12M": 3.6,
+                "minDeposit": 2000,
+                "channel": "恒生 Mobile App / 網上理財",
+                "notes": "優越理財美元新資金特選（6個月高達4.00%）"
+              },
+              "existing": {
+                "1M": 1.4,
+                "3M": 2.2,
+                "6M": 2.3,
+                "12M": 2.1,
+                "minDeposit": 2000,
+                "channel": "網上理財 / 分行",
+                "notes": "現有資金牌價參考"
+              }
+            }
+          }
+        },
+        {
+          "id": "hangseng-preferred",
+          "name": "優進理財 / 綜合戶口",
+          "englishName": "Preferred / Integrated Account",
+          "tierLevel": "standard",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": null,
+                "3M": 2.4,
+                "6M": 2.2,
+                "12M": null,
+                "minDeposit": 10000,
+                "channel": "恒生 Mobile App / 網上理財",
+                "notes": "網上尊享新資金定存優惠"
+              },
+              "existing": {
+                "1M": 0.1,
+                "3M": 0.25,
+                "6M": 0.35,
+                "12M": 0.45,
+                "minDeposit": 10000,
+                "channel": "網上理財 / 分行",
+                "notes": "現有資金牌價參考"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": null,
+                "3M": 3.6,
+                "6M": 3.8,
+                "12M": 3.4,
+                "minDeposit": 2000,
+                "channel": "恒生 Mobile App / 網上理財",
+                "notes": "一般綜合戶口美元新資金（通常低於優越理財 0.2%）"
+              },
+              "existing": {
+                "1M": 1.2,
+                "3M": 2.0,
+                "6M": 2.1,
+                "12M": 1.9,
+                "minDeposit": 2000,
+                "channel": "網上理財 / 分行",
+                "notes": "現有資金牌價參考"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "sc",
+      "name": "渣打銀行",
+      "shortName": "渣打 SC",
+      "englishName": "Standard Chartered Hong Kong",
+      "category": "traditional",
+      "color": "#0473EA",
+      "officialUrl": "https://www.sc.com/hk/zh/deposits/time-deposit/",
+      "tiers": [
+        {
+          "id": "sc-priority",
+          "name": "優先私人理財 / 優先理財",
+          "englishName": "Priority Private / Priority",
+          "tierLevel": "wealth",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": null,
+                "3M": 2.4,
+                "6M": 2.4,
+                "12M": 3.1,
+                "minDeposit": 10000,
+                "channel": "SC Mobile / 網上理財",
+                "notes": "網上新資金定期優惠；另設「亞洲萬里通」里數定存"
+              },
+              "existing": {
+                "1M": 0.15,
+                "3M": 2.2,
+                "6M": 2.2,
+                "12M": 2.6,
+                "minDeposit": 10000,
+                "channel": "SC Mobile / 網上理財",
+                "notes": "網上特選現有資金參考（一般低於新資金約0.2%-0.5%）"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": null,
+                "3M": 3.3,
+                "6M": 3.4,
+                "12M": 3.4,
+                "minDeposit": 2000,
+                "channel": "SC Mobile / 網上理財",
+                "notes": "網上美元新資金特惠利率"
+              },
+              "existing": {
+                "1M": 1.2,
+                "3M": 2.8,
+                "6M": 2.9,
+                "12M": 2.9,
+                "minDeposit": 2000,
+                "channel": "SC Mobile / 網上理財",
+                "notes": "現有資金網上參考"
+              }
+            }
+          }
+        },
+        {
+          "id": "sc-premium",
+          "name": "Premium理財 / 綜合存款戶口",
+          "englishName": "Premium / Easy Banking",
+          "tierLevel": "standard",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": null,
+                "3M": 2.4,
+                "6M": 2.4,
+                "12M": 2.8,
+                "minDeposit": 10000,
+                "channel": "SC Mobile / 網上理財",
+                "notes": "一般網上客戶新資金優惠"
+              },
+              "existing": {
+                "1M": 0.1,
+                "3M": 2.0,
+                "6M": 2.0,
+                "12M": 2.4,
+                "minDeposit": 10000,
+                "channel": "SC Mobile / 網上理財",
+                "notes": "現有資金網上參考"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": null,
+                "3M": 3.3,
+                "6M": 3.3,
+                "12M": 3.3,
+                "minDeposit": 2000,
+                "channel": "SC Mobile / 網上理財",
+                "notes": "一般網上客戶美元新資金"
+              },
+              "existing": {
+                "1M": 1.0,
+                "3M": 2.6,
+                "6M": 2.7,
+                "12M": 2.7,
+                "minDeposit": 2000,
+                "channel": "SC Mobile / 網上理財",
+                "notes": "現有資金網上參考"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "citi",
+      "name": "花旗銀行",
+      "shortName": "花旗 Citibank",
+      "englishName": "Citibank Hong Kong",
+      "category": "traditional",
+      "color": "#003B70",
+      "officialUrl": "https://www.citibank.com.hk/chinese/deposits/time-deposit/",
+      "tiers": [
+        {
+          "id": "citi-cpc",
+          "name": "花旗私人客戶",
+          "englishName": "Citigold Private Client",
+          "tierLevel": "wealth",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": null,
+                "3M": 3.3,
+                "6M": 2.9,
+                "12M": null,
+                "minDeposit": 50000,
+                "channel": "客戶經理登記 / Citi Mobile",
+                "notes": "全新花旗私人客戶兼符指定財富管理/保險條件最高3.20%-3.30%"
+              },
+              "existing": {
+                "1M": 1.2,
+                "3M": 2.3,
+                "6M": 2.2,
+                "12M": 2.1,
+                "minDeposit": 50000,
+                "channel": "Citi Mobile / 分行",
+                "notes": "現有客戶即時浮動報價參考（每日隨市場變動）"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": null,
+                "3M": 4.2,
+                "6M": 3.8,
+                "12M": null,
+                "minDeposit": 10000,
+                "channel": "客戶經理登記 / Citi Mobile",
+                "notes": "全新花旗私人客戶指定新資金推廣最高4.00%-4.20%"
+              },
+              "existing": {
+                "1M": 2.6,
+                "3M": 3.2,
+                "6M": 3.1,
+                "12M": 3.0,
+                "minDeposit": 10000,
+                "channel": "Citi Mobile / 分行",
+                "notes": "現有客戶浮動報價參考"
+              }
+            }
+          }
+        },
+        {
+          "id": "citi-citigold",
+          "name": "Citigold",
+          "englishName": "Citigold",
+          "tierLevel": "wealth",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": null,
+                "3M": 3.2,
+                "6M": 2.8,
+                "12M": null,
+                "minDeposit": 50000,
+                "channel": "客戶經理登記 / Citi Mobile",
+                "notes": "全新 Citigold 客戶符指定新資金及投資條件最高3.10%-3.20%"
+              },
+              "existing": {
+                "1M": 1.1,
+                "3M": 2.2,
+                "6M": 2.1,
+                "12M": 2.0,
+                "minDeposit": 50000,
+                "channel": "Citi Mobile",
+                "notes": "現有資金參考"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": null,
+                "3M": 4.1,
+                "6M": 3.7,
+                "12M": null,
+                "minDeposit": 10000,
+                "channel": "客戶經理登記 / Citi Mobile",
+                "notes": "全新 Citigold 美元新資金推廣最高3.90%-4.10%"
+              },
+              "existing": {
+                "1M": 2.5,
+                "3M": 3.1,
+                "6M": 3.0,
+                "12M": 2.9,
+                "minDeposit": 10000,
+                "channel": "Citi Mobile",
+                "notes": "現有資金參考"
+              }
+            }
+          }
+        },
+        {
+          "id": "citi-plus",
+          "name": "Citi Plus / 一般銀行客戶",
+          "englishName": "Citi Plus / Citibanking",
+          "tierLevel": "standard",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": null,
+                "3M": 2.5,
+                "6M": 2.4,
+                "12M": 2.3,
+                "minDeposit": 50000,
+                "channel": "Citi Mobile App",
+                "notes": "App 內浮動新資金定存報價參考"
+              },
+              "existing": {
+                "1M": 0.9,
+                "3M": 2.0,
+                "6M": 1.9,
+                "12M": 1.8,
+                "minDeposit": 50000,
+                "channel": "Citi Mobile App",
+                "notes": "App 內現有資金報價參考"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": null,
+                "3M": 3.4,
+                "6M": 3.3,
+                "12M": 3.2,
+                "minDeposit": 10000,
+                "channel": "Citi Mobile App",
+                "notes": "App 內浮動新資金報價參考"
+              },
+              "existing": {
+                "1M": 2.2,
+                "3M": 2.9,
+                "6M": 2.8,
+                "12M": 2.7,
+                "minDeposit": 10000,
+                "channel": "Citi Mobile App",
+                "notes": "App 內現有資金報價參考"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "dbs",
+      "name": "星展銀行",
+      "shortName": "星展 DBS",
+      "englishName": "DBS Bank (Hong Kong)",
+      "category": "traditional",
+      "color": "#E31837",
+      "officialUrl": "https://www.dbs.com.hk/personal-zh/deposits/fixed-deposits",
+      "tiers": [
+        {
+          "id": "dbs-treasures",
+          "name": "星展豐盛理財 / 豐盛私人客戶",
+          "englishName": "DBS Treasures / Treasures Private Client",
+          "tierLevel": "wealth",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": null,
+                "3M": 3.1,
+                "6M": 3.5,
+                "12M": 3.1,
+                "minDeposit": 200000,
+                "channel": "DBS digibank App / 網上理財",
+                "notes": "須登記指定網上新資金推廣任務（4-6個月總年利率可達3.2%-3.5%）"
+              },
+              "existing": {
+                "1M": null,
+                "3M": 2.9,
+                "6M": 2.95,
+                "12M": 2.8,
+                "minDeposit": 50000,
+                "channel": "DBS digibank App",
+                "notes": "網上現有資金特選參考（約2.80%-2.95%）"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": null,
+                "3M": 4.2,
+                "6M": 4.4,
+                "12M": 3.95,
+                "minDeposit": 25000,
+                "channel": "DBS digibank App / 網上理財",
+                "notes": "豐盛理財美元新資金特惠（3-6個月達3.95%-4.40%）"
+              },
+              "existing": {
+                "1M": null,
+                "3M": 3.85,
+                "6M": 3.85,
+                "12M": 3.6,
+                "minDeposit": 6000,
+                "channel": "DBS digibank App",
+                "notes": "網上現有資金美元優惠參考"
+              }
+            }
+          }
+        },
+        {
+          "id": "dbs-general",
+          "name": "一般個人理財客戶",
+          "englishName": "DBS Personal Banking",
+          "tierLevel": "standard",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": null,
+                "3M": 3.05,
+                "6M": 3.05,
+                "12M": 2.8,
+                "minDeposit": 50000,
+                "channel": "DBS digibank App / 網上理財",
+                "notes": "網上特惠定存（5萬港元起；登記指定4/6個月新資金任務可達3.40%-3.50%）"
+              },
+              "existing": {
+                "1M": null,
+                "3M": 2.8,
+                "6M": 2.85,
+                "12M": 2.7,
+                "minDeposit": 50000,
+                "channel": "DBS digibank App",
+                "notes": "一般網上現有資金定存參考"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": null,
+                "3M": 3.95,
+                "6M": 3.95,
+                "12M": 3.7,
+                "minDeposit": 6000,
+                "channel": "DBS digibank App / 網上理財",
+                "notes": "一般客戶網上美元新資金優惠"
+              },
+              "existing": {
+                "1M": null,
+                "3M": 3.8,
+                "6M": 3.8,
+                "12M": 3.5,
+                "minDeposit": 6000,
+                "channel": "DBS digibank App",
+                "notes": "一般網上現有資金參考"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "bea",
+      "name": "東亞銀行",
+      "shortName": "東亞 BEA",
+      "englishName": "The Bank of East Asia",
+      "category": "traditional",
+      "color": "#CF0A2C",
+      "officialUrl": "https://www.hkbea.com/html/tc/bea-personal-banking-time-deposit-rates.html",
+      "tiers": [
+        {
+          "id": "bea-supreme-gold",
+          "name": "顯卓私人理財 / 顯卓理財",
+          "englishName": "SupremeGold Private / SupremeGold",
+          "tierLevel": "wealth",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": null,
+                "3M": 3.35,
+                "6M": 3.35,
+                "12M": 3.35,
+                "minDeposit": 10000,
+                "channel": "東亞手機銀行 / 網上銀行",
+                "notes": "顯卓私人理財3.35%/顯卓理財3.30%；配合指定投資或保險6個月可達4.00%"
+              },
+              "existing": {
+                "1M": null,
+                "3M": 3.15,
+                "6M": 3.15,
+                "12M": 3.2,
+                "minDeposit": 10000,
+                "channel": "東亞手機銀行 / 網上銀行",
+                "notes": "現有資金一般較新資金低約0.1%-0.2%"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": null,
+                "3M": 3.95,
+                "6M": 3.95,
+                "12M": 3.95,
+                "minDeposit": 1000,
+                "channel": "東亞手機銀行 / 網上銀行",
+                "notes": "顯卓私人理財美元新資金網上優惠3.95%"
+              },
+              "existing": {
+                "1M": null,
+                "3M": 3.75,
+                "6M": 3.85,
+                "12M": 3.85,
+                "minDeposit": 1000,
+                "channel": "東亞手機銀行 / 網上銀行",
+                "notes": "現有資金約低新資金0.1%"
+              }
+            }
+          }
+        },
+        {
+          "id": "bea-supreme",
+          "name": "至尊理財 / BEA GOAL",
+          "englishName": "Supreme Account / BEA GOAL",
+          "tierLevel": "standard",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": null,
+                "3M": 3.25,
+                "6M": 3.25,
+                "12M": 3.25,
+                "minDeposit": 10000,
+                "channel": "東亞手機銀行 / 網上銀行",
+                "notes": "至尊理財 / BEA GOAL 網上新資金特惠3.25%"
+              },
+              "existing": {
+                "1M": null,
+                "3M": 3.1,
+                "6M": 3.1,
+                "12M": 3.15,
+                "minDeposit": 10000,
+                "channel": "東亞手機銀行 / 網上銀行",
+                "notes": "現有資金網上參考"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": null,
+                "3M": 3.75,
+                "6M": 3.85,
+                "12M": 3.85,
+                "minDeposit": 1000,
+                "channel": "東亞手機銀行 / 網上銀行",
+                "notes": "網上美元新資金特惠"
+              },
+              "existing": {
+                "1M": null,
+                "3M": 3.65,
+                "6M": 3.75,
+                "12M": 3.75,
+                "minDeposit": 1000,
+                "channel": "東亞手機銀行 / 網上銀行",
+                "notes": "現有資金網上參考"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "fubon",
+      "name": "富邦銀行",
+      "shortName": "富邦 Fubon",
+      "englishName": "Fubon Bank (Hong Kong)",
+      "category": "traditional",
+      "color": "#00829B",
+      "officialUrl": "https://www.fubonbank.com.hk/tc/deposits/time-deposit.html",
+      "tiers": [
+        {
+          "id": "fubon-high-net",
+          "name": "Fubon+ 大額新資金特惠（HK$100萬 / US$12.8萬起）",
+          "englishName": "Fubon+ High-Deposit New Funds",
+          "tierLevel": "wealth",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": null,
+                "3M": 3.55,
+                "6M": 3.6,
+                "12M": 3.75,
+                "minDeposit": 1000000,
+                "channel": "Fubon+ App / 分行",
+                "notes": "3/4個月上調至3.55%，12個月高達3.75%（100萬港元起）"
+              },
+              "existing": {
+                "1M": null,
+                "3M": 3.2,
+                "6M": 3.35,
+                "12M": 3.55,
+                "minDeposit": 500000,
+                "channel": "Fubon+ App",
+                "notes": "Fubon+ App 靈活金額（不論新舊資金參考）"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": null,
+                "3M": 4.7,
+                "6M": 4.7,
+                "12M": 4.1,
+                "minDeposit": 128000,
+                "channel": "Fubon+ App / 分行",
+                "notes": "美元3/4/6個月新資金上調至4.70%（毋須複雜投資任務）"
+              },
+              "existing": {
+                "1M": null,
+                "3M": 4.0,
+                "6M": 3.9,
+                "12M": 3.75,
+                "minDeposit": 50000,
+                "channel": "Fubon+ App",
+                "notes": "現有資金 Fubon+ App 參考"
+              }
+            }
+          }
+        },
+        {
+          "id": "fubon-standard",
+          "name": "Fubon+ App 一般門檻（HK$50萬或以下）",
+          "englishName": "Fubon+ Standard Tier",
+          "tierLevel": "standard",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": null,
+                "3M": 3.2,
+                "6M": 3.4,
+                "12M": 3.55,
+                "minDeposit": 500000,
+                "channel": "Fubon+ App",
+                "notes": "50萬港元起新舊資金優惠"
+              },
+              "existing": {
+                "1M": null,
+                "3M": 3.2,
+                "6M": 3.4,
+                "12M": 3.55,
+                "minDeposit": 500000,
+                "channel": "Fubon+ App",
+                "notes": "Fubon+ App 不論新舊資金（50萬起）"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": null,
+                "3M": 4.1,
+                "6M": 4.0,
+                "12M": 3.85,
+                "minDeposit": 10000,
+                "channel": "Fubon+ App",
+                "notes": "一般美元定存門檻"
+              },
+              "existing": {
+                "1M": null,
+                "3M": 3.9,
+                "6M": 3.85,
+                "12M": 3.7,
+                "minDeposit": 10000,
+                "channel": "Fubon+ App",
+                "notes": "現有資金參考"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "ocbc",
+      "name": "華僑銀行",
+      "shortName": "華僑 OCBC",
+      "englishName": "OCBC Hong Kong",
+      "category": "traditional",
+      "color": "#ED1C24",
+      "officialUrl": "https://www.ocbc.com.hk/personal-banking/deposits/time-deposit",
+      "tiers": [
+        {
+          "id": "ocbc-premier",
+          "name": "宏富理財",
+          "englishName": "OCBC Premier Banking",
+          "tierLevel": "wealth",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": null,
+                "3M": 3.2,
+                "6M": 3.45,
+                "12M": 3.78,
+                "minDeposit": 100000,
+                "channel": "分行 / 網上理財",
+                "notes": "宏富理財私人客戶12個月最高3.78%（一般宏富理財約3.55%）"
+              },
+              "existing": {
+                "1M": null,
+                "3M": 2.75,
+                "6M": 2.9,
+                "12M": 3.0,
+                "minDeposit": 100000,
+                "channel": "網上理財 / 分行",
+                "notes": "現有資金參考"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": null,
+                "3M": 4.0,
+                "6M": 4.15,
+                "12M": 4.2,
+                "minDeposit": 15000,
+                "channel": "分行 / 網上理財",
+                "notes": "宏富理財美元新資金優惠（視推廣可達4.20%-4.50%）"
+              },
+              "existing": {
+                "1M": null,
+                "3M": 3.5,
+                "6M": 3.65,
+                "12M": 3.7,
+                "minDeposit": 15000,
+                "channel": "網上理財 / 分行",
+                "notes": "現有資金參考"
+              }
+            }
+          }
+        },
+        {
+          "id": "ocbc-personal",
+          "name": "一般個人客戶",
+          "englishName": "OCBC Personal Banking",
+          "tierLevel": "standard",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": null,
+                "3M": 3.0,
+                "6M": 3.25,
+                "12M": 3.4,
+                "minDeposit": 500000,
+                "channel": "網上理財 / 分行",
+                "notes": "一般個人新資金優惠（門檻較宏富理財高）"
+              },
+              "existing": {
+                "1M": null,
+                "3M": 2.5,
+                "6M": 2.65,
+                "12M": 2.75,
+                "minDeposit": 100000,
+                "channel": "網上理財 / 分行",
+                "notes": "現有資金參考"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": null,
+                "3M": 3.8,
+                "6M": 3.95,
+                "12M": 4.0,
+                "minDeposit": 30000,
+                "channel": "網上理財 / 分行",
+                "notes": "一般個人美元新資金優惠"
+              },
+              "existing": {
+                "1M": null,
+                "3M": 3.3,
+                "6M": 3.45,
+                "12M": 3.5,
+                "minDeposit": 15000,
+                "channel": "網上理財 / 分行",
+                "notes": "現有資金參考"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "mox",
+      "name": "Mox Bank",
+      "shortName": "Mox Bank",
+      "englishName": "Mox Bank (Digital Bank)",
+      "category": "digital",
+      "color": "#00B69C",
+      "officialUrl": "https://mox.com/zh/features/time-deposit/",
+      "tiers": [
+        {
+          "id": "mox-all",
+          "name": "所有個人客戶（不設分級）",
+          "englishName": "All Personal Customers",
+          "tierLevel": "digital",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": 2.6,
+                "3M": 2.8,
+                "6M": 2.8,
+                "12M": 2.8,
+                "minDeposit": 1,
+                "channel": "Mox App（即時派息）",
+                "notes": "開立時即時派息；可配合 Mission Bonus 賺額外年利率"
+              },
+              "existing": {
+                "1M": 2.4,
+                "3M": 2.8,
+                "6M": 2.8,
+                "12M": 2.8,
+                "minDeposit": 1,
+                "channel": "Mox App（即時派息）",
+                "notes": "基本定期息率通常不限新舊資金"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": 3.7,
+                "3M": 3.9,
+                "6M": 4.0,
+                "12M": 4.0,
+                "minDeposit": 1,
+                "channel": "Mox App（即時派息）",
+                "notes": "美元定存最高4.00%（不定期設短天期外匯快閃優惠）"
+              },
+              "existing": {
+                "1M": 3.5,
+                "3M": 3.9,
+                "6M": 3.9,
+                "12M": 3.9,
+                "minDeposit": 1,
+                "channel": "Mox App（即時派息）",
+                "notes": "現有資金美元定期參考"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "welab",
+      "name": "WeLab Bank 匯立銀行",
+      "shortName": "WeLab 匯立",
+      "englishName": "WeLab Bank",
+      "category": "digital",
+      "color": "#0055FF",
+      "officialUrl": "https://www.welab.bank/zh/feature/gosave/",
+      "tiers": [
+        {
+          "id": "welab-gosave",
+          "name": "GoSave 2.0 / 目標定期存款",
+          "englishName": "GoSave 2.0 / Goal Deposit",
+          "tierLevel": "digital",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": 2.5,
+                "3M": 3.05,
+                "6M": 3.45,
+                "12M": 3.5,
+                "minDeposit": 10,
+                "channel": "WeLab Bank App",
+                "notes": "不限新舊資金，HK$10起存（12/13個月達3.30%-3.50%）"
+              },
+              "existing": {
+                "1M": 2.5,
+                "3M": 3.05,
+                "6M": 3.45,
+                "12M": 3.5,
+                "minDeposit": 10,
+                "channel": "WeLab Bank App",
+                "notes": "現有資金同享目標定期及 GoSave 2.0 利率"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": 3.4,
+                "3M": 3.8,
+                "6M": 3.9,
+                "12M": 3.9,
+                "minDeposit": 10,
+                "channel": "WeLab Bank App",
+                "notes": "GoSave 2.0 美元定期（不限新舊資金）"
+              },
+              "existing": {
+                "1M": 3.4,
+                "3M": 3.8,
+                "6M": 3.9,
+                "12M": 3.9,
+                "minDeposit": 10,
+                "channel": "WeLab Bank App",
+                "notes": "現有資金同享美元定存利率"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "livi",
+      "name": "livi bank 理慧銀行",
+      "shortName": "livi 理慧",
+      "englishName": "livi bank",
+      "category": "digital",
+      "color": "#00B5D6",
+      "officialUrl": "https://www.livibank.com/zh_HK/feature/time-deposit.html",
+      "tiers": [
+        {
+          "id": "livi-tier-50k",
+          "name": "高息階梯（HK$5萬+ / US$100+）",
+          "englishName": "Tier HK$50,000+ / US$100+",
+          "tierLevel": "digital",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": 2.0,
+                "3M": 2.9,
+                "6M": 3.1,
+                "12M": 3.25,
+                "minDeposit": 50000,
+                "channel": "livi App",
+                "notes": "存款額達 HK$50,000 或以上，不限新舊資金"
+              },
+              "existing": {
+                "1M": 2.0,
+                "3M": 2.9,
+                "6M": 3.1,
+                "12M": 3.25,
+                "minDeposit": 50000,
+                "channel": "livi App",
+                "notes": "現有資金同享高息階梯（HK$5萬起）"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": 3.3,
+                "3M": 4.0,
+                "6M": 4.0,
+                "12M": 4.35,
+                "minDeposit": 100,
+                "channel": "livi App",
+                "notes": "美元12個月高達4.35%，門檻僅 US$100，不限新舊資金"
+              },
+              "existing": {
+                "1M": 3.3,
+                "3M": 4.0,
+                "6M": 4.0,
+                "12M": 4.35,
+                "minDeposit": 100,
+                "channel": "livi App",
+                "notes": "現有資金同享美元4.00%-4.35%"
+              }
+            }
+          }
+        },
+        {
+          "id": "livi-tier-base",
+          "name": "基礎階梯（HK$500 – <HK$5萬）",
+          "englishName": "Base Tier HK$500 - <HK$50k",
+          "tierLevel": "standard",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": 1.0,
+                "3M": 1.3,
+                "6M": 1.45,
+                "12M": 1.6,
+                "minDeposit": 500,
+                "channel": "livi App",
+                "notes": "小額基礎階梯（5萬港元以下12個月約1.60%）"
+              },
+              "existing": {
+                "1M": 1.0,
+                "3M": 1.3,
+                "6M": 1.45,
+                "12M": 1.6,
+                "minDeposit": 500,
+                "channel": "livi App",
+                "notes": "小額基礎階梯，不限新舊資金"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": 3.3,
+                "3M": 4.0,
+                "6M": 4.0,
+                "12M": 4.35,
+                "minDeposit": 100,
+                "channel": "livi App",
+                "notes": "美元只需 US$100 即享高息階梯"
+              },
+              "existing": {
+                "1M": 3.3,
+                "3M": 4.0,
+                "6M": 4.0,
+                "12M": 4.35,
+                "minDeposit": 100,
+                "channel": "livi App",
+                "notes": "現有資金同享"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "za",
+      "name": "ZA Bank 眾安銀行",
+      "shortName": "ZA Bank 眾安",
+      "englishName": "ZA Bank",
+      "category": "digital",
+      "color": "#00C88C",
+      "officialUrl": "https://bank.za.group/hk/deposit",
+      "tiers": [
+        {
+          "id": "za-promo-coupon",
+          "name": "新客 / 加息券推廣",
+          "englishName": "New Customer / Rate-Up Coupon",
+          "tierLevel": "digital",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": 4.5,
+                "3M": 3.1,
+                "6M": 3.0,
+                "12M": 2.9,
+                "minDeposit": 1,
+                "channel": "ZA Bank App（使用加息券）",
+                "notes": "配合 ZA Quest 加息券或新客邀請碼（7天推廣期另可達更高息，設金額上限）"
+              },
+              "existing": {
+                "1M": 0.51,
+                "3M": 0.51,
+                "6M": 1.61,
+                "12M": 2.01,
+                "minDeposit": 1,
+                "channel": "ZA Bank App",
+                "notes": "常規基本利率（3個月0.51%、6個月1.61%、12個月2.01%；未計加息券）"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": 3.8,
+                "3M": 4.0,
+                "6M": 3.9,
+                "12M": 3.7,
+                "minDeposit": 1,
+                "channel": "ZA Bank App（使用加息券）",
+                "notes": "基本息率連 App 內美元加息券參考"
+              },
+              "existing": {
+                "1M": 2.2,
+                "3M": 2.6,
+                "6M": 2.5,
+                "12M": 2.4,
+                "minDeposit": 1,
+                "channel": "ZA Bank App",
+                "notes": "未使用加息券之基礎美元利率參考"
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "cmbwinglung",
+      "name": "招商永隆銀行",
+      "shortName": "招商永隆 Wing Lung",
+      "englishName": "CMB Wing Lung Bank",
+      "category": "traditional",
+      "color": "#C8102E",
+      "officialUrl": "https://www.cmbwinglungbank.com/wlb_corporate/hk/personal/deposits/time-deposit.html",
+      "tiers": [
+        {
+          "id": "cmbwinglung-sunflower",
+          "name": "金葵花理財 / 大額新資金（HK$50萬 / US$5萬起）",
+          "englishName": "Sunflower Banking / High-Deposit Tier",
+          "tierLevel": "wealth",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": null,
+                "3M": 1.95,
+                "6M": 3.35,
+                "12M": 3.3,
+                "minDeposit": 500000,
+                "channel": "招商永隆手機App（一點通）",
+                "notes": "50萬港元或以上新資金（6個月3.35%、12個月3.30%）；金葵花客戶於App可享額外優惠"
+              },
+              "existing": {
+                "1M": 0.25,
+                "3M": 1.95,
+                "6M": 2.0,
+                "12M": 2.0,
+                "minDeposit": 500000,
+                "channel": "一點通 App / 分行",
+                "notes": "一般/現有資金定期參考（實際以 App 即時報價為準）"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": null,
+                "3M": 3.15,
+                "6M": 4.15,
+                "12M": 4.15,
+                "minDeposit": 50000,
+                "channel": "招商永隆手機App（一點通）",
+                "notes": "5萬美元或以上新資金（6個月及12個月高達4.15%）"
+              },
+              "existing": {
+                "1M": 1.2,
+                "3M": 3.15,
+                "6M": 3.1,
+                "12M": 3.05,
+                "minDeposit": 50000,
+                "channel": "一點通 App / 分行",
+                "notes": "一般/現有資金美元定期參考"
+              }
+            }
+          }
+        },
+        {
+          "id": "cmbwinglung-app",
+          "name": "一點通 App 一般門檻（HK$1萬 / US$1千起）",
+          "englishName": "CMB Wing Lung App Standard Tier",
+          "tierLevel": "standard",
+          "rates": {
+            "HKD": {
+              "new": {
+                "1M": null,
+                "3M": 1.9,
+                "6M": 3.2,
+                "12M": 3.15,
+                "minDeposit": 10000,
+                "channel": "招商永隆手機App（一點通）",
+                "notes": "HK$1萬至<50萬合資格新資金（6個月3.20%、12個月3.15%）"
+              },
+              "existing": {
+                "1M": 0.25,
+                "3M": 1.9,
+                "6M": 1.95,
+                "12M": 1.95,
+                "minDeposit": 10000,
+                "channel": "一點通 App / 分行",
+                "notes": "一般/現有資金標準定期參考"
+              }
+            },
+            "USD": {
+              "new": {
+                "1M": null,
+                "3M": 3.05,
+                "6M": 3.9,
+                "12M": 3.8,
+                "minDeposit": 1000,
+                "channel": "招商永隆手機App（一點通）",
+                "notes": "US$1千至<5萬合資格新資金（6個月3.90%、12個月3.80%）"
+              },
+              "existing": {
+                "1M": 1.0,
+                "3M": 3.05,
+                "6M": 3.0,
+                "12M": 2.95,
+                "minDeposit": 1000,
+                "channel": "一點通 App / 分行",
+                "notes": "一般/現有資金美元標準參考"
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

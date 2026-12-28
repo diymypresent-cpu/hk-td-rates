@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.hktdrates.daily-update</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/usr/bin/ruby</string>
+    <string>/Users/testing/.gemini/antigravity/scratch/hk-td-rates/scripts/update_rates.rb</string>
+    <string>--trigger=launchd_10am</string>
+  </array>
+  <key>WorkingDirectory</key>
+  <string>/Users/testing/.gemini/antigravity/scratch/hk-td-rates</string>
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key>
+    <integer>10</integer>
+    <key>Minute</key>
+    <integer>0</integer>
+  </dict>
+  <key>StandardOutPath</key>
+  <string>/Users/testing/.gemini/antigravity/scratch/hk-td-rates/logs/launchd.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/testing/.gemini/antigravity/scratch/hk-td-rates/logs/launchd.err.log</string>
+  <key>RunAtLoad</key>
+  <false/>
+</dict>
+</plist>
